@@ -1,5 +1,17 @@
 # larmindon-core
 
+> [!IMPORTANT]
+> **This repository has moved and is archived.** larmindon-core now lives in the
+> [larmindon](https://github.com/edmistond/larmindon) repository as a Cargo
+> workspace member at
+> [`crates/larmindon-core`](https://github.com/edmistond/larmindon/tree/main/crates/larmindon-core),
+> with its full history. Open issues and pull requests there.
+>
+> This copy is kept read-only so existing references keep resolving: old
+> larmindon commits that depend on this repository's `main` branch still build,
+> and the branches here (including `multi-engine`) remain available for
+> reference. Nothing new lands here.
+
 Core audio/ASR engine for the Larmindon real-time speech-to-text application.
 
 This crate contains the platform-independent transcription pipeline: audio capture, resampling, voice activity detection (VAD), and streaming ASR — locally via [parakeet-rs](https://github.com/altunenes/parakeet-rs) (Nemotron, with optional Sortformer speaker diarization) or through the Soniox realtime WebSocket API. It is designed to be consumed by different UI frontends through the `EngineEventSink` trait.
